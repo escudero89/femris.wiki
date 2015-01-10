@@ -1,7 +1,9 @@
-# Snowplow
+# FEMRIS
 
-<img src="https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/snowplow-logo-large.png"
- alt="Snowplow logo" title="Snowplow" align="right" />
+<img src="https://github.com/escudero89/femris/blob/master/core/qml/resources/images/femris_logo.png"
+ alt="Femris logo" title="Femris" align="right" />
+
+FEMRIS es un programa educativo diseñado para el aprendizaje del [Método de Elementos Finitos]. Trabaja en conjunto con [MATLAB] o [GNU Octave], brindando de una buena compatibilidad con el software [GiD].
 
 Snowplow is an enterprise-strength marketing and product analytics platform. It does three things:
 
@@ -69,6 +71,10 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
+[Método de Elementos Finitos]:http://es.wikipedia.org/wiki/M%C3%A9todo_de_los_elementos_finitos
+[MATLAB]:http://www.mathworks.com/products/matlab/
+[GNU Octave]:https://www.gnu.org/software/octave/
+[GiD]:http://www.gidhome.com/
 [website]: http://snowplowanalytics.com
 [wiki]: https://github.com/snowplow/snowplow/wiki
 [architecture-image]: https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/technical-architecture.png
