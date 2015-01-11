@@ -5,33 +5,9 @@
 
 FEMRIS es un programa educativo diseñado para el aprendizaje del [Método de Elementos Finitos]. Trabaja en conjunto con [MATLAB] o [GNU Octave], brindando de una buena compatibilidad con el software [GiD].
 
-Snowplow is an enterprise-strength marketing and product analytics platform. It does three things:
+## Instalación Rápida
 
-1. Identifies your users, and tracks the way they engage with your website or application
-2. Stores your users' behavioural data in a scalable "event data warehouse" you control: in Amazon S3 and (optionally) Amazon Redshift or Postgres
-3. Lets you leverage the biggest range of tools to analyse that data incl. big data toolset (e.g. Hive, Pig, Mahout) via EMR or more traditional tools e.g. Tableau, R, Chartio to analyse that behavioural data
-
-**To find out more, please check out the [Snowplow website] [website] and the [Snowplow wiki] [wiki].**
-
-## Snowplow technology 101
-
-The repository structure follows the conceptual architecture of Snowplow, which consists of five loosely coupled stages:
-
-![architecture] [architecture-image]
-
-To briefly explain these five sub-systems:
-
-* **Trackers** fire Snowplow events. Currently we have 12 trackers, covering web, mobile, desktop, server and IoT
-* **Collectors** receive Snowplow events from trackers. Currently we have three different event collectors, sinking events either to Amazon S3 or Amazon Kinesis
-* **Enrich** cleans up the raw Snowplow events, enriches them and puts them into storage. Currently we have a Hadoop-based enrichment process, and a Kinesis-based process
-* **Storage** is where the Snowplow events live. Currently we store the Snowplow events in a flatfile structure on S3, and in the Redshift and Postgres databases
-* **Analytics** are performed on the Snowplow events. Currently we have a set of recipes and cubes as SQL views for both Redshift and Postgres, and an online cookbook of ad hoc analyses that work with Redshift, Postgres and Hive. We also have data models for [Looker] [looker] in LookML
-
-**For more information on the current Snowplow architecture, please see the [Technical architecture] [architecture-doc]**.
-
-## Quickstart
-
-Assuming git, **[Vagrant] [vagrant-install]** and **[VirtualBox] [virtualbox-install]** installed:
+En proceso de escritura
 
 ```bash
  host$ git clone https://github.com/snowplow/snowplow.git
@@ -41,12 +17,12 @@ guest$ cd /vagrant/3-enrich/scala-common-enrich
 guest$ sbt test
 ```
 
-## Find out more
+## Más Información
 
-| **[Technical Docs] [techdocs]**     | **[Setup Guide] [setup]**     | **[Roadmap] [roadmap]**           | **[Contributing] [contributing]**           |
-|-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|
-| [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [roadmap-image]] [roadmap] | [![i4] [contributing-image]] [contributing] |
-| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its five sub-systems |
+| **[Documentación Técnica] [techdocs]**     | **[Guía del Usuario _Alumno_] [userGuide]**     | **[Guía del Usuario _Profesor_] [teacherGuide]**     | **[Roadmap] [roadmap]**           | **[Agradecimientos] [contributing]**           |
+|-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|---------------------------------------------|
+| [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [roadmap-image]] [roadmap] | [![i4] [contributing-image]] [contributing] | [![i5] [contributing-image]] [contributing] |
+| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its five sub-systems | Detailed technical documentation on Snowplow and its five sub-systems |
 
 ## Contributing
 
@@ -75,6 +51,19 @@ limitations under the License.
 [MATLAB]:http://www.mathworks.com/products/matlab/
 [GNU Octave]:https://www.gnu.org/software/octave/
 [GiD]:http://www.gidhome.com/
+
+[techdocs]: https://github.com/snowplow/snowplow/wiki/SnowPlow-technical-documentation
+[setup]: https://github.com/snowplow/snowplow/wiki/Setting-up-SnowPlow
+[roadmap]: https://github.com/snowplow/snowplow/wiki/Product-roadmap
+[contributing]: https://github.com/snowplow/snowplow/wiki/Contributing
+[userGuide]: https://github.com/snowplow/snowplow/wiki/Contributing
+[teacherGuide]: https://github.com/snowplow/snowplow/wiki/Contributing
+
+[techdocs-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/techdocs.png
+[setup-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/setup.png
+[roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
+[contributing-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
+
 [website]: http://snowplowanalytics.com
 [wiki]: https://github.com/snowplow/snowplow/wiki
 [architecture-image]: https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/technical-architecture.png
@@ -92,12 +81,3 @@ limitations under the License.
 [vagrant-install]: http://docs.vagrantup.com/v2/installation/index.html
 [virtualbox-install]: https://www.virtualbox.org/wiki/Downloads
 
-[techdocs-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/techdocs.png
-[setup-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/setup.png
-[roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
-[contributing-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
-
-[techdocs]: https://github.com/snowplow/snowplow/wiki/SnowPlow-technical-documentation
-[setup]: https://github.com/snowplow/snowplow/wiki/Setting-up-SnowPlow
-[roadmap]: https://github.com/snowplow/snowplow/wiki/Product-roadmap
-[contributing]: https://github.com/snowplow/snowplow/wiki/Contributing
