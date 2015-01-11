@@ -25,19 +25,8 @@ guest$ sbt test
 
 | **[Documentación Técnica] [techdocs]**     | **[Guía del _Alumno_] [userGuide]**     | **[Guía del _Profesor_] [teacherGuide]**     | **[Roadmap] [roadmap]**           |
 |-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|
-| [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [roadmap-image]] [roadmap] | [![i4] [contributing-image]] [contributing] |
+| [![i1] [techdocs-image]] [techdocs] | [![i2] [userGuide-image]] [userGuide] | [![i3] [teacherGuide-image]] [teacherGuide] | [![i4] [roadmap-image]] [roadmap] |
 | Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its five sub-systems |
-
-## Contributing
-
-We're committed to a loosely-coupled architecture for Snowplow and would love to get your contributions within each of the five sub-systems.
-
-If you would like help implementing a new tracker, adding an additional enrichment or loading Snowplow events into an alternative database, check out our **[Contributing] [contributing]** page on the wiki!
-
-## Questions or need help?
-
-Check out the **[Talk to us] [talk-to-us]** page on our wiki.
-
 
 ## Licencia
 
@@ -57,34 +46,23 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 >
 > License File at http://www.gnu.org/licenses/lgpl.txt
 
+<!-- EXTERNAL LINKS -->
+
 [FEM]:http://es.wikipedia.org/wiki/M%C3%A9todo_de_los_elementos_finitos
 [MATLAB]:http://www.mathworks.com/products/matlab/
 [GNU Octave]:https://www.gnu.org/software/octave/
 [GiD]:http://www.gidhome.com/
 
-[techdocs]: https://github.com/snowplow/snowplow/wiki/SnowPlow-technical-documentation
-[setup]: https://github.com/snowplow/snowplow/wiki/Setting-up-SnowPlow
-[roadmap]: https://github.com/snowplow/snowplow/wiki/Product-roadmap
-[contributing]: https://github.com/snowplow/snowplow/wiki/Contributing
-[userGuide]: https://github.com/snowplow/snowplow/wiki/Contributing
-[teacherGuide]: https://github.com/snowplow/snowplow/wiki/Contributing
+<!-- WIKI REFERENCES -->
+
+[techdocs]: https://github.com/escudero89/femris/wiki/Documentaci%C3%B3n-T%C3%A9cnica
+[roadmap]: https://github.com/escudero89/femris/wiki/Roadmap
+[userGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Alumno
+[teacherGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Profesor
+
+<!-- IMAGES -->
 
 [techdocs-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/techdocs.png
-[setup-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/setup.png
+[userGuide-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/setup.png
+[teacherGuide-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
 [roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
-[contributing-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
-
-[talk-to-us]: https://github.com/snowplow/snowplow/wiki/Talk-to-us
-[license]: http://www.apache.org/licenses/LICENSE-2.0
-
-[website]: http://snowplowanalytics.com
-[wiki]: https://github.com/snowplow/snowplow/wiki
-[architecture-image]: https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/technical-architecture.png
-[architecture-doc]: https://github.com/snowplow/snowplow/wiki/Technical-architecture
-
-[setup]: https://github.com/snowplow/snowplow/wiki/Setting-up-SnowPlow
-[tech-docs]: https://github.com/snowplow/snowplow/wiki/SnowPlow%20technical%20documentation
-[tracker-protocol]: https://github.com/snowplow/snowplow/wiki/snowplow-tracker-protocol
-[collector-logs]: https://github.com/snowplow/snowplow/wiki/Collector-logging-formats
-[data-structure]: https://github.com/snowplow/snowplow/wiki/canonical-event-model
-[looker]: http://www.looker.com/
