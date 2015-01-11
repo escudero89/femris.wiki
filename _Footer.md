@@ -1,4 +1,1 @@
-[[Home]] *|* [[About|Snowplow-overview]] *|*
-[[Project|Snowplow-project-and-community]] *|*
-[[Setup Guide|Setting-up-Snowplow]] *|*
-[[Technical Docs|Snowplow-technical-documentation]] *|* Copyright &copy; 2012-2014 Snowplow Analytics Ltd
+[[Home]] *|* [[About|Acerca de FEMRIS]] *|* [[Documentación Técnica]] *|* Copyright &copy; 2014-2015 FEMRIS
