@@ -23,10 +23,10 @@ guest$ sbt test
 
 ## Más Información
 
-| **[Documentación Técnica] [techdocs]**     | **[Guía del _Alumno_] [userGuide]**     | **[Guía del _Profesor_] [teacherGuide]**     | **[Roadmap] [roadmap]**           |
-|-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|
-| [![i1] [techdocs-image]] [techdocs] | [![i2] [userGuide-image]] [userGuide] | [![i3] [teacherGuide-image]] [teacherGuide] | [![i4] [roadmap-image]] [roadmap] |
-| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its five sub-systems |
+| **[Documentación Técnica] [techdocs]**     | **[Guía del Usuario] [userGuide]**     | **[Roadmap] [roadmap]**           |
+|-------------------------------------|-------------------------------|-----------------------------------|
+| [![i1] [techdocs-image]] [techdocs] | [![i2] [userGuide-image]] [userGuide] | [![i3] [roadmap-image]] [roadmap] |
+| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow |
 
 ## Licencia
 
@@ -57,12 +57,12 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 
 [techdocs]: https://github.com/escudero89/femris/wiki/Documentaci%C3%B3n-T%C3%A9cnica
 [roadmap]: https://github.com/escudero89/femris/wiki/Roadmap
-[userGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Alumno
+[userGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Usuario
+[studentGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Alumno
 [teacherGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Profesor
 
 <!-- IMAGES -->
 
-[techdocs-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/techdocs.png
-[userGuide-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/setup.png
-[teacherGuide-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
-[roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
+[techdocs-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/techdocs.png
+[userGuide-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/userGuide.png
+[roadmap-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/roadmap.png
