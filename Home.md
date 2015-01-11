@@ -57,12 +57,12 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 
 [techdocs]: https://github.com/escudero89/femris/wiki/Documentaci%C3%B3n-T%C3%A9cnica
 [roadmap]: https://github.com/escudero89/femris/wiki/Roadmap
-[userGuide]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/userGuide.png
+[userGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Alumno
 [teacherGuide]: https://github.com/escudero89/femris/wiki/Gu%C3%ADa-del-Profesor
 
 <!-- IMAGES -->
 
 [techdocs-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/techdocs.png
-[userGuide-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/setup.png
+[userGuide-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/userGuide.png
 [teacherGuide-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
 [roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
