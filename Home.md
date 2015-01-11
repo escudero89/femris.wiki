@@ -3,7 +3,11 @@
 <img src="https://github.com/escudero89/femris/blob/master/core/qml/resources/images/femris_logo.png"
  alt="Femris logo" title="Femris" align="right" />
 
-FEMRIS es un programa educativo diseñado para el aprendizaje del [Método de Elementos Finitos]. Trabaja en conjunto con [MATLAB] o [GNU Octave], brindando de una buena compatibilidad con el software [GiD].
+**__Finite Element Method leaRnIng Software__**
+
+**FEMRIS** es un programa educativo diseñado para el aprendizaje del [Método de Elementos Finitos] [FEM]. Trabaja en conjunto con [MATLAB] o [GNU Octave], brindando de una buena compatibilidad con el software [GiD].
+
+La documentación para éste software, dada su naturaleza educativa, se encuentra dividida en dos partes: una guía de usuario para el [_alumno_] [userGuide], y otra para el [_profesor_] [teacherGuide].
 
 ## Instalación Rápida
 
@@ -19,10 +23,10 @@ guest$ sbt test
 
 ## Más Información
 
-| **[Documentación Técnica] [techdocs]**     | **[Guía del Usuario _Alumno_] [userGuide]**     | **[Guía del Usuario _Profesor_] [teacherGuide]**     | **[Roadmap] [roadmap]**           | **[Agradecimientos] [contributing]**           |
-|-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|---------------------------------------------|
-| [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [roadmap-image]] [roadmap] | [![i4] [contributing-image]] [contributing] | [![i5] [contributing-image]] [contributing] |
-| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its five sub-systems | Detailed technical documentation on Snowplow and its five sub-systems |
+| **[Documentación Técnica] [techdocs]**     | **[Guía del _Alumno_] [userGuide]**     | **[Guía del _Profesor_] [teacherGuide]**     | **[Roadmap] [roadmap]**           |
+|-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|
+| [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [roadmap-image]] [roadmap] | [![i4] [contributing-image]] [contributing] |
+| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its five sub-systems |
 
 ## Contributing
 
@@ -47,7 +51,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-[Método de Elementos Finitos]:http://es.wikipedia.org/wiki/M%C3%A9todo_de_los_elementos_finitos
+[FEM]:http://es.wikipedia.org/wiki/M%C3%A9todo_de_los_elementos_finitos
 [MATLAB]:http://www.mathworks.com/products/matlab/
 [GNU Octave]:https://www.gnu.org/software/octave/
 [GiD]:http://www.gidhome.com/
@@ -64,20 +68,17 @@ limitations under the License.
 [roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
 [contributing-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
 
+[talk-to-us]: https://github.com/snowplow/snowplow/wiki/Talk-to-us
+[license]: http://www.apache.org/licenses/LICENSE-2.0
+
 [website]: http://snowplowanalytics.com
 [wiki]: https://github.com/snowplow/snowplow/wiki
 [architecture-image]: https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/technical-architecture.png
 [architecture-doc]: https://github.com/snowplow/snowplow/wiki/Technical-architecture
-[talk-to-us]: https://github.com/snowplow/snowplow/wiki/Talk-to-us
-[contributing]: https://github.com/snowplow/snowplow/wiki/Contributing
-[license]: http://www.apache.org/licenses/LICENSE-2.0
+
 [setup]: https://github.com/snowplow/snowplow/wiki/Setting-up-SnowPlow
 [tech-docs]: https://github.com/snowplow/snowplow/wiki/SnowPlow%20technical%20documentation
 [tracker-protocol]: https://github.com/snowplow/snowplow/wiki/snowplow-tracker-protocol
 [collector-logs]: https://github.com/snowplow/snowplow/wiki/Collector-logging-formats
 [data-structure]: https://github.com/snowplow/snowplow/wiki/canonical-event-model
 [looker]: http://www.looker.com/
-
-[vagrant-install]: http://docs.vagrantup.com/v2/installation/index.html
-[virtualbox-install]: https://www.virtualbox.org/wiki/Downloads
-
