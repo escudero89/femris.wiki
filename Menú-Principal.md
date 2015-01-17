@@ -4,7 +4,14 @@
 
 Al iniciar **FEMRIS**, puedes encontrar una pantalla similar a la que aparece arriba. Desde aquí, puedes comenzar a trabajar con un _Caso de Estudio_ (ya sea uno nuevo o cargando uno ya existente), o acceder al [[Tutorial]].
 
-Puedes regresar en cualquier momento a ésta vista yendo a `Ir/Menu Principal` desde la **barra de menús**.
+Puedes regresar en cualquier momento a ésta vista desde `Ir/Menu Principal` en la **barra de menús**.
+
+| Parte de la Ventana | Para qué se usa |
+| ------------------- | --------------- |
+| Archivo | Usa el botón **Archivo** para acceder a las opciones básicas de manipulación de _Casos de Estudio_ (crear, guardar, cargar, cerrar y exportar archivo `*.femris`).
+| Edición | Usa el botón **Edición** para acceder a las [[Preferencias]].
+| Ir      | Usa el botón **Ir** para navegar entre las diferentes pantallas principales de la aplicación: [[Menú Principal]], [[Selección de Etapa]], [[Tutorial]].
+| Ayuda   | Con el botón de **Ayuda** puedes acceder al [[Acerca de.
 
 ### Barra de menús
 
@@ -16,15 +23,19 @@ Usa el botón **Archivo** para acceder a las opciones básicas de manipulación 
 
 **2. Edición**
 
-Usa el botón **Archivo** para acceder a las opciones básicas de manipulación de _Casos de Estudio_ (crear, guardar, cargar, cerrar y exportar archivo `*.femris`).
+Usa el botón **Edición** para acceder a las [[Preferencias]].
 
 **3. Ir**
 
-Usa el botón **Archivo** para acceder a las opciones básicas de manipulación de _Casos de Estudio_ (crear, guardar, cargar, cerrar y exportar archivo `*.femris`).
+Usa el botón **Ir** para navegar entre las diferentes pantallas principales de la aplicación:
+
+* [[Menú Principal]].
+* [[Selección de Etapa]].
+* [[Tutorial]].
 
 **5. Ayuda**
 
-Usa el botón **Archivo** para acceder a las opciones básicas de manipulación de _Casos de Estudio_ (crear, guardar, cargar, y cerrar archivo `*.femris`).
+Con el botón de **Ayuda** puedes acceder al [[Acerca de.
 
 ***
 
