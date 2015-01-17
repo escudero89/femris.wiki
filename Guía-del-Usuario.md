@@ -5,9 +5,9 @@
 <!--![Home][home-image]-->
 
 ***
-**1. Archivo**
+1. **Archivo**
 
-> Usa el botón **Archivo** para acceder a las opciones básicas de manipulación de _Casos de Estudio_ (crear, guardar, cargar, cerrar y exportar archivo <tt>*.femris</tt>).
+Usa el botón **Archivo** para acceder a las opciones básicas de manipulación de _Casos de Estudio_ (crear, guardar, cargar, cerrar y exportar archivo <tt>*.femris</tt>).
 
 8. **Barra de Estado**
 
