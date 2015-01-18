@@ -8,3 +8,4 @@
  * [[Dominio]]
  * [[Funciones de Forma]]
  * [[Resultados]]
+  * [Resultados](#Modelo de Elasticidad)
