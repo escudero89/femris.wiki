@@ -21,7 +21,7 @@ Cada elemento del **índice** adopta un color distinto, dependiendo en qué tipo
 | Blanco  | Elemento seleccionado actualmente.
 | Azul    | Es un elemento de categoría. Al seleccionarse, muestra nuevas opciones.
 | Violeta | Conduce a un enlace externo cuando se le realiza un _click_. Éste enlace es abierto usando el navegador web por defecto del usuario.
-| Verde   | Elemento común. Al ser seleccionado, abre el **tutorial** relacionado.
+| Verde   | Elemento común. Al ser seleccionado, abre el documento relacionado en el **visor**.
 
 <!-- - - - - - - - - - - - - - - REFERENCIAS - - - - - - - - - - - - - - -->
 <!-- Images -->
