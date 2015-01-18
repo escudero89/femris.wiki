@@ -1,3 +1,4 @@
+* [[Inicio|Home]]
 * [[Documentación Técnica]]
 * [[Guía del Profesor]]
 * [[Guía del Usuario]]
@@ -10,3 +11,4 @@
  * [[Resultados]]
    * [Elasticidad](Resultados#modelo-de-elasticidad)
     * [Transporte de Calor](Resultados#modelo-de-transporte-de-calor)
+* [[Contacto]]
