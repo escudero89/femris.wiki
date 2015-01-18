@@ -25,10 +25,11 @@ Busca una versión adecuada para ti en [Releases][releases].
 
 ## Más Información
 
-| **[Documentación Técnica] [techdocs]**     | **[Guía del Usuario] [userGuide]**     |
-|-------------------------------|-------------------------------|
-| [![i1] [techdocs-image]] [techdocs] | [![i2] [userGuide-image]] [userGuide] | [![i3] [roadmap-image]] [roadmap] |
-| Recorre la documentación asociada al _código fuente_ de FEMRIS, creada con [Doxygen][doxygen] y [YUIDoc][yuidoc].  | Una guía complementaria sobre como utilizar FEMRIS al 100%. |
+|     |     |
+| --- | --- |
+|[![i1] [techdocs-image]] [techdocs] | **[Documentación Técnica] [techdocs]**.<br /> Recorre la documentación asociada al _código fuente_ de **FEMRIS**, creada con [Doxygen][doxygen] y [YUIDoc][yuidoc]. | 
+|[![i2] [userGuide-image] ] [userGuide] | **[Guía del Usuario] [userGuide]** <br />  Una guía complementaria sobre como utilizar **FEMRIS** al 100%.  |
+|     |     |
 
 ## Licencia
 
