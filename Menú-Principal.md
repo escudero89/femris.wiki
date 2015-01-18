@@ -46,4 +46,4 @@ En el **menú principal** aparecen tres grandes bloques de trabajo: _Tutorial_, 
 
 <!-- - - - - - - - - - - - - - - REFERENCIAS - - - - - - - - - - - - - - -->
 <!-- Images -->
-[home-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/guide/home.jpg
+[home-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/guide/home.png
