@@ -25,10 +25,10 @@ Busca una versión adecuada para ti en [Releases][releases].
 
 ## Más Información
 
-| **[Documentación Técnica] [techdocs]**     | **[Guía del Usuario] [userGuide]**     | **[Roadmap] [roadmap]**           |
-|-------------------------------------|-------------------------------|-----------------------------------|
+| **[Documentación Técnica] [techdocs]**     | **[Guía del Usuario] [userGuide]**     |
+|-------------------------------|-------------------------------|
 | [![i1] [techdocs-image]] [techdocs] | [![i2] [userGuide-image]] [userGuide] | [![i3] [roadmap-image]] [roadmap] |
-| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow |
+| Recorre la documentación asociada al _código fuente_ de FEMRIS, creada con [Doxygen][doxygen] y [YUIDoc][yuidoc].  | Una guía complementaria sobre como utilizar FEMRIS al 100%. |
 
 ## Licencia
 
@@ -61,6 +61,9 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 [releases]:https://github.com/escudero89/femris/releases
 [source-code]:https://github.com/escudero89/femris
 
+[doxygen]:http://www.stack.nl/~dimitri/doxygen/
+[yuidoc]:http://yui.github.io/yuidoc/
+
 <!-- WIKI REFERENCES -->
 
 [techdocs]: https://github.com/escudero89/femris/wiki/Documentaci%C3%B3n-T%C3%A9cnica
@@ -71,6 +74,6 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 
 <!-- IMAGES -->
 
-[techdocs-image]: wiki/images/techdocs.png
-[userGuide-image]: wiki/images/userGuide.png
-[roadmap-image]: wiki/images/roadmap.png
+[techdocs-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/techdocs.png
+[userGuide-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/userGuide.png
+[roadmap-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/roadmap.png
