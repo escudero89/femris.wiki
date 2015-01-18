@@ -7,19 +7,21 @@
 
 **FEMRIS** es un programa educativo diseñado para el aprendizaje del [Método de Elementos Finitos] [FEM]. Trabaja en conjunto con [MATLAB] o [GNU Octave], brindando de una buena compatibilidad con el software [GiD].
 
-La documentación para éste software, dada su naturaleza educativa, se encuentra dividida en dos partes: una guía de usuario para el [_alumno_] [userGuide], y otra para el [_profesor_] [teacherGuide].
+La documentación para éste software, dada su naturaleza educativa, se encuentra dividida en dos partes: una [guía de usuario][userGuide] (pensada principalmente para el [_alumno_]), y otra para el [_profesor_] [teacherGuide].
+
+Además se encuentra disponible una [documentación técnica][techdocs] dirigida a programadores y a aquellos usuarios que estén interesados en saber más sobre el [código fuente][source-code].
 
 ## Instalación Rápida
 
-En proceso de escritura
+### Requerimientos
 
-```bash
- host$ git clone https://github.com/snowplow/snowplow.git
- host$ cd snowplow
- host$ vagrant up && vagrant ssh
-guest$ cd /vagrant/3-enrich/scala-common-enrich
-guest$ sbt test
-```
+FEMRIS hace uso de [GNU Octave][octave] o [MATLAB][matlab], por lo que deberías tener instalado en tu sistema alguno de estos dos interpretes.
+
+> Aún así, puedes usar el **tutorial** de FEMRIS sin necesidad de tener instalados dichos interpretes.
+
+### Instalador
+
+Busca una versión adecuada para ti en [Releases][releases].
 
 ## Más Información
 
@@ -52,6 +54,12 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 [MATLAB]:http://www.mathworks.com/products/matlab/
 [GNU Octave]:https://www.gnu.org/software/octave/
 [GiD]:http://www.gidhome.com/
+
+[octave]:https://www.gnu.org/software/octave/download.html
+[matlab]:http://www.mathworks.com/products/matlab/whatsnew.html
+
+[releases]:https://github.com/escudero89/femris/releases
+[source-code]:https://github.com/escudero89/femris
 
 <!-- WIKI REFERENCES -->
 

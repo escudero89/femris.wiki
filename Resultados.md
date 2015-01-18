@@ -10,6 +10,14 @@
 | Barra de menús | Use la barra de menús para realizar tareas de gestión de _Casos de Estudio_, para acceder a opciones de configuración y para trasladarse entre las pantallas principales de la aplicación.
 | Visor          | El **visor** despliega el documento asociado al elemento señalizado actualmente en el **índice**. Éste es un documento en formato web, por lo que puede ser accedido también desde el navegador (ver _Botón BROWSER_).
 
+## Modelo de Elasticidad
+
+PAn pan pan
+
+## Modelo de Transporte de Calor
+
+PAn pan pan
+
 <!-- - - - - - - - - - - - - - - REFERENCIAS - - - - - - - - - - - - - - -->
 <!-- Images -->
 [results-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/guide/ce_results.png
