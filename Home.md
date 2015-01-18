@@ -63,6 +63,6 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 
 <!-- IMAGES -->
 
-[techdocs-image]: ./images/techdocs.png
+[techdocs-image]: wiki/images/techdocs.png
 [userGuide-image]: wiki/images/userGuide.png
-[roadmap-image]: images/roadmap.png
+[roadmap-image]: wiki/images/roadmap.png
