@@ -7,7 +7,9 @@
 
 **FEMRIS** es un programa educativo diseñado para el aprendizaje del [Método de Elementos Finitos] [FEM]. Trabaja en conjunto con [MATLAB] o [GNU Octave], brindando de una buena compatibilidad con el software [GiD].
 
-La documentación para éste software, dada su naturaleza educativa, se encuentra dividida en dos partes: una guía de usuario para el [_alumno_] [userGuide], y otra para el [_profesor_] [teacherGuide].
+La documentación para éste software, dada su naturaleza educativa, se encuentra dividida en dos partes: una [guía de usuario][userGuide] (pensada principalmente para el [_alumno_]), y otra para el [_profesor_] [teacherGuide].
+
+Además se encuentra disponible una [documentación técnica][techdocs] dirigida a programadores y a aquellos usuarios que estén interesados en saber más sobre el [código fuente][source-code].
 
 ## Instalación Rápida
 
@@ -57,6 +59,7 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 [matlab]:http://www.mathworks.com/products/matlab/whatsnew.html
 
 [releases]:https://github.com/escudero89/femris/releases
+[source-code]:https://github.com/escudero89/femris
 
 <!-- WIKI REFERENCES -->
 
