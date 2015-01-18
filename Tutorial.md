@@ -1,6 +1,6 @@
 ![Tutorial (preview)][tutorial-image]
 
-###
+***
 
 | Parte de la interfaz | Para qué se utiliza |
 | -------------------- | ------------------- |
