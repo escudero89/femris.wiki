@@ -2,4 +2,4 @@
 
 <!-- - - - - - - - - - - - - - - REFERENCIAS - - - - - - - - - - - - - - -->
 <!-- Images -->
-[tutorial-image]: wiki/images/tutorial.png
+[tutorial-image]: images/tutorial.png
