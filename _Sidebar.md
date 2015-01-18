@@ -8,5 +8,5 @@
  * [[Dominio]]
  * [[Funciones de Forma]]
  * [[Resultados]]
-  * [Elasticidad](Resultados#Modelo de Elasticidad)
-  * [Transporte de Calor](Resultados#Modelo de Elasticidad)
+   * [Elasticidad](Resultados#modelo-de-elasticidad)
+    * [Transporte de Calor](Resultados#modelo-de-transporte-de-calor)
