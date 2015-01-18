@@ -2,13 +2,13 @@
 
 ###
 
-
 | Parte de la interfaz | Para qué se utiliza |
 | -------------------- | ------------------- |
-| Archivo | Usa el botón **Archivo** para acceder a las opciones básicas de manipulación de _Casos de Estudio_ (crear, guardar, cargar, cerrar y exportar archivo `*.femris`).
-| Edición | Desde el botón **Edición** puedes acceder a las [[Preferencias]].
-| Ir      | Usa el botón **Ir** para navegar entre las diferentes pantallas principales de la aplicación: [[Menú Principal]], [[Selección de Etapa]], [[Tutorial]].
-| Ayuda   | Con el botón de **Ayuda** puedes acceder a éste tutorial y a información acerca del programa.
+| Índice         | Use el **índice** para obtener acceso a cada uno de los elementos multimedia que conforman el **tutorial**. Cada elemento del índice adopta un color en particular cuando el _mouse_ se posiciona sobre él. Para obtener más información, vea el apartado #Indice más abajo.
+| Botón Regresar | Retorna a la pantalla anterior desde la cuál accedió al **tutorial**.
+| Botón BROWSER  | Abre el contenido que muestra el **visor** actualmente en el navegador web por defecto del usuario.
+| Barra de menús | Use la barra de menús para realizar tareas de gestión de _Casos de Estudio_, para acceder a opciones de configuración y para trasladarse entre las pantallas principales de la aplicación.
+| Visor          | El **visor** despliega el documento asociado al elemento señalizado actualmente en el **índice**. Éste es un documento en formato web, por lo que puede ser accedido también desde el navegador (ver _Botón BROWSER_).
 
 ## Índice
 
