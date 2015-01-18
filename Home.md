@@ -11,15 +11,15 @@ La documentación para éste software, dada su naturaleza educativa, se encuentr
 
 ## Instalación Rápida
 
-En proceso de escritura
+### Requerimientos
 
-```bash
- host$ git clone https://github.com/snowplow/snowplow.git
- host$ cd snowplow
- host$ vagrant up && vagrant ssh
-guest$ cd /vagrant/3-enrich/scala-common-enrich
-guest$ sbt test
-```
+FEMRIS hace uso de [GNU Octave][octave] o [MATLAB][matlab], por lo que deberías tener instalado en tu sistema alguno de estos dos interpretes.
+
+> Aún así, puedes usar el **tutorial** de FEMRIS sin necesidad de tener instalados dichos interpretes.
+
+### Instalador
+
+Busca una versión adecuada para ti en [Releases][releases].
 
 ## Más Información
 
@@ -52,6 +52,11 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 [MATLAB]:http://www.mathworks.com/products/matlab/
 [GNU Octave]:https://www.gnu.org/software/octave/
 [GiD]:http://www.gidhome.com/
+
+[octave]:https://www.gnu.org/software/octave/download.html
+[matlab]:http://www.mathworks.com/products/matlab/whatsnew.html
+
+[releases]:https://github.com/escudero89/femris/releases
 
 <!-- WIKI REFERENCES -->
 
