@@ -63,6 +63,6 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 
 <!-- IMAGES -->
 
-[techdocs-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/techdocs.png =128x
-[userGuide-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/userGuide.png =128x
-[roadmap-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/images/roadmap.png =128x
+[techdocs-image]: ../images/techdocs.png
+[userGuide-image]: ../images/userGuide.png
+[roadmap-image]: ../images/roadmap.png
