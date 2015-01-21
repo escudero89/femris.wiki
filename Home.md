@@ -27,7 +27,7 @@ Busca una versión adecuada para ti en [Releases][releases].
 
 |     |     |
 | --- | --- |
-|[![i1] [techdocs-image]] [techdocs] | **[Documentación Técnica] [techdocs]**.<br /> Recorre la documentación asociada al _código fuente_ de **FEMRIS**, creada con [Doxygen][doxygen] y [YUIDoc][yuidoc]. | 
+|[![i1] [techdocs-image]] [techdocs] | **[Documentación Técnica] [techdocs]**.<br /> Recorre la documentación asociada al _código fuente_ de **FEMRIS**, creada con [Doxygen][doxygen] y [Doxx][doxx]. | 
 |[![i2] [userGuide-image] ] [userGuide] | **[Guía del Usuario] [userGuide]** <br />  Una guía complementaria sobre como utilizar **FEMRIS** al 100%.  |
 |     |     |
 
@@ -63,7 +63,7 @@ FEMRIS se encuentra liberado bajo una licencia **LGPL 2.1**:
 [source-code]:https://github.com/escudero89/femris
 
 [doxygen]:http://www.stack.nl/~dimitri/doxygen/
-[yuidoc]:http://yui.github.io/yuidoc/
+[doxx]:https://github.com/FGRibreau/doxx
 
 <!-- WIKI REFERENCES -->
 
