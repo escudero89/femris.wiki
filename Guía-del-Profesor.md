@@ -174,7 +174,21 @@ Para esos archivos en los que se ha decidido por colocarle el _layout_ se tienen
 
 Dado a que la cantidad es muy superior a la que se pretende cubrir con este documento, sólo se describirán aquellos elementos más básicos ha incluir. Para un rango más grande de posibilidades, visite [Bootstrap][bootstrap] o [MathJax][mathjax].
 
+### Sintaxis en LaTeX
 
+Para agregar ecuaciones matemáticas o similar utilizando la sintaxis de LaTeX, puede usar como archivo base al [Problema de Ejemplo][problema-de-ejemplo] incluido en el tutorial.
+
+Básicamente, para ecuaciones y elementos de LaTeX _inline_, se puede convocar haciendo uso de los apóstrofes invertidos (`). Por ejemplo:
+
+```html
+<p>Este es un ejemplo de una ecuación `f(x) = a * x + b` que será <em>renderizada</em> como LaTeX por <strong>MathJax</strong></p>
+```
+
+Esto se visualizará en el tutorial como:
+
+> ![][inline-mathjax]
+
+### Videos e Imágenes
 
 
 
@@ -189,3 +203,5 @@ Dado a que la cantidad es muy superior a la que se pretende cubrir con este docu
 [bootstrap]: http://getbootstrap.com/components/
 
 [layout]: https://github.com/escudero89/femris/blob/master/core/qml/docs/layout.html
+
+[inline-mathjax]: https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/teachersGuide-inlineMathJax.png
