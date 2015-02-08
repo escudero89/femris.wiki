@@ -188,12 +188,32 @@ Esto se visualizará en el tutorial como:
 
 > ![][inline-mathjax]
 
+También puedes escribir bloques de código LaTeX, de la misma forma que harías en dicho lenguaje. Por ejemplo:
+
+```html
+<div class="output">
+\[ 
+\mathbf{u}^e = \mathbf{C} \cdot \mathbf{\alpha}^e
+\]
+</div>
+```
+
+Como se puede observar, para ecuaciones que no son _inlines_, la sintaxis es igual a la de LaTeX. Incluso se utiliza los `\[`, `\]` como indicadores de la ecuación.
+
+> El bloque de `<div class="output"></div>` solamente se utiliza para darle un estilo especial a las ecuaciones, para resaltarlas del resto del HTML. No es obligatorio para visualizar correctamente el código en LaTeX.
+
+
 ### Videos e Imágenes
 
+Las imágenes y los videos se colocan de la misma forma que se colocarían en cualquier código HTML. Por ejemplo, una imagen podría ser:
 
+```html
+<img class="img-responsive img-thumbnail" src="img/imagen.png">
+```
 
+Nótese que la ubicación es en `img/nombre_imagen`. Cuando coloques imágenes nuevas, ten en cuenta ese detalle. Es decir, en vez de colocarlas en `core/qml/docs/view/img` o similar, usar `core/qml/docs/img` o una carpeta en esa misma posición.
 
-
+Esto se debe a que el archivo generado para utilizar en el tutorial es `current.html`, y se ubica en `core/qml/docs`, por lo que todas las direcciones relativas deben ser tomadas en base a esta ubicación, y no otra.
 
 <!-- REFERENCES -->
 [xml-info]: http://www.w3schools.com/xml/xml_whatis.asp
