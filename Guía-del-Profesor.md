@@ -217,14 +217,35 @@ Esto se debe a que el archivo generado para utilizar en el tutorial es `current.
 
 # Editando el Contenido
 
+Existe una separación entre el FEMRIS compilado y el resto del contenido editable. Sí deseas editar cualquier archivo de las carpetas a continuación, puedes hacerlo sin necesidad de que FEMRIS se vuelva a compilar. Estas son:
+
++ Todos los archivos y carpetas que se encuentran dentro de `core/qml/docs`.
++ Todos los archivos y carpetas que se encuentran dentro de `core/scripts`.
+
+Para que los cambios se reflejen en la aplicación, las carpetas `docs` y `scripts` han de ser reemplazadas con la nueva versión modificada. Para que los cambios que hagas puedan ser compartidos, deberás [crear un _pull-request_][pull-request] con ellos, e indicar a los usuarios de FEMRIS que:
+
++ Descargen desde [GitHub/escudero89/femris][github-femris] todo el [contenido en formato ZIP][github-femris-zip] (o _click_ en el link anterior, que está siempre actualizado).
++ Reemplacen las carpetas `docs` y `scripts` en la ubicación de la aplicación FEMRIS.
+
+> Claro que antes de ello, deberás esperar a que el _pull-request_ sea aceptado.
+
+## Editando el Contenido
+
+Como se ha establecido antes, todo el material referido al tutorial se encuentra en [`core/qml/docs`](https://github.com/escudero89/femris/tree/master/core/qml/docs). 
+
+Allí también se encuentra todo el contenido en general del software, por lo que puedes editar casi todo el contenido multimedia de FEMRIS.
 
 <!-- REFERENCES -->
-[xml-info]: http://www.w3schools.com/xml/xml_whatis.asp
-[indice-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/indice.jpg
+[xml-info]:http://www.w3schools.com/xml/xml_whatis.asp
+[indice-image]:https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/indice.jpg
 
-[mathjax]: http://www.mathjax.org/
-[bootstrap]: http://getbootstrap.com/components/
+[mathjax]:http://www.mathjax.org/
+[bootstrap]:http://getbootstrap.com/components/
 
-[layout]: https://github.com/escudero89/femris/blob/master/core/qml/docs/layout.html
+[layout]:https://github.com/escudero89/femris/blob/master/core/qml/docs/layout.html
 
-[inline-mathjax]: https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/teachersGuide-inlineMathJax.png
+[inline-mathjax]:https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/teachersGuide-inlineMathJax.png
+
+[pull-request]:https://github.com/escudero89/femris/pulls?q=is%3Aopen+is%3Apr
+[github-femris]:https://github.com/escudero89/femris
+[github-femris-zip]:https://github.com/escudero89/femris/archive/master.zip
