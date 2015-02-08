@@ -215,6 +215,9 @@ Nótese que la ubicación es en `img/nombre_imagen`. Cuando coloques imágenes n
 
 Esto se debe a que el archivo generado para utilizar en el tutorial es `current.html`, y se ubica en `core/qml/docs`, por lo que todas las direcciones relativas deben ser tomadas en base a esta ubicación, y no otra.
 
+# Editando el Contenido
+
+
 <!-- REFERENCES -->
 [xml-info]: http://www.w3schools.com/xml/xml_whatis.asp
 [indice-image]: https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/indice.jpg
