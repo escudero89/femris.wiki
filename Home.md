@@ -28,7 +28,8 @@ Busca una versión adecuada para ti en [Releases][releases].
 |     |     |
 | --- | --- |
 |[![i1] [techdocs-image]] [techdocs] | **[Documentación Técnica] [techdocs]**.<br /> Recorre la documentación asociada al _código fuente_ de **FEMRIS**, creada con [Doxygen][doxygen] y [Doxx][doxx]. | 
-|[![i2] [userGuide-image] ] [userGuide] | **[Guía del Usuario] [userGuide]** <br />  Una guía complementaria sobre como utilizar **FEMRIS** al 100%.  |
+|[![i2] [userGuide-image] ] [teacherGuide] | **[Guía del Profesor] [userGuide]** <br />  Una breve guía apuntada a profesores que quieran sacarle mejor provecho al material multimedia que acompaña a **FEMRIS**.  |
+|[![i3] [userGuide-image] ] [userGuide] | **[Guía del Usuario] [userGuide]** <br />  Una guía complementaria sobre como utilizar **FEMRIS** al 100%.  |
 |     |     |
 
 ## Licencia
