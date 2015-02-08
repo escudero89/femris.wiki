@@ -17,7 +17,7 @@ Además se encuentra disponible una [documentación técnica][techdocs] dirigida
 
 FEMRIS hace uso de [GNU Octave][octave] o [MATLAB][matlab], por lo que deberías tener instalado en tu sistema alguno de estos dos interpretes.
 
-> Aún así, puedes usar el **tutorial** de FEMRIS sin necesidad de tener instalados dichos interpretes.
+> Aún así, puedes usar el **tutorial** de FEMRIS sin necesidad de tenerlos instalados.
 
 ### Instalador
 
