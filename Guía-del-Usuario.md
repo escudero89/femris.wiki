@@ -4,6 +4,8 @@ La función de esta guía es la de proveer soporte de cada una de las diferentes
 
 La guía está separada en diferentes secciones, en base a la pantalla en la que estés interesado saber más. Cada sub-índice expande más sobre cada una de ellas.
 
+## Enlaces
+
  * [[Menú Principal]]
    * [[Primera vez]]
  * [[Tutorial]]
