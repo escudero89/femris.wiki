@@ -14,9 +14,7 @@
 | Barra de menús | Use la barra de menús para realizar tareas de gestión de _Casos de Estudio_, para acceder a opciones de configuración y para trasladarse entre las pantallas principales de la aplicación.
 | Barra de estado | Muestra mensajes que emite **FEMRIS** relacionados a una acción en particular o un evento de algo que acaba ocurrir. Se utiliza principalmente para retroalimentación en ciertos contextos.
 
-# Modelos Disponibles
-
-En esta primera etapa está la selección de un modelo físico. Entre los disponibles tenemos:
+# Modelos Físicos Disponibles
 
 ## Transporte de Calor
 
