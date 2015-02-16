@@ -4,6 +4,13 @@ Sin embargo, dado a la relativa simplicidad de modificación del contenido del t
 
 En síntesis, el objetivo de esta sección es la de presentar medios para la **modificación** del materia **didáctico** contenido en FEMRIS.
 
+| Tabla de Contenidos |
+----------------------
+| [[Tutorial|Guía del Profesor#tutorial]] |
+| [[Contenido Multimedia|Guía del Profesor#contenido-multimedia]] |
+| [[Editando el Contenido|Guía del Profesor#editando-el-contenido]] |
+| [[Modificando Ejemplos|Guía del Profesor#modificando-ejemplos]] |
+
 # Tutorial
 
 Todo el material presente en el **tutorial** incluido en FEMRIS se encuentra ubicado en `core/qml/docs/view`. Todo cambio que se realice en materia de agregar o quitar archivos en dicha localización debe reflejarse en el archivo `core/qml/docs/index.xml`.
@@ -186,7 +193,7 @@ Básicamente, para ecuaciones y elementos de LaTeX _inline_, se puede convocar h
 
 Esto se visualizará en el tutorial como:
 
-> ![][inline-mathjax]
+> ![Imagen de la visualización web de MathJax][inline-mathjax]
 
 También puedes escribir bloques de código LaTeX, de la misma forma que harías en dicho lenguaje. Por ejemplo:
 
@@ -235,6 +242,156 @@ Como se ha establecido antes, todo el material referido al tutorial se encuentra
 
 Allí también se encuentra todo el contenido en general del software, por lo que puedes editar casi todo el contenido multimedia de FEMRIS.
 
+# Modificando Ejemplos
+
+Los _ejemplos_ hacen referencia a aquellas mallas de elementos finitos que el usuario puede optar por en la etapa de [[Dominio]]. Para agregar nuevos, basta con seguir un simple procedimiento, que explicitaremos aquí mediante un ejemplo.
+
+Supongamos que el resultado final que se desea alcanzar es el que muestra la figura siguiente:
+
+![Imagen de ejemplo para el dominio: rombo de 5 nodos y 4 elementos][example-image]
+
+## Paso 1. Diseño del nuevo ejemplo.
+
+Primero de todo, hay que plasmar el nuevo ejemplo en papel u otro medio. Siempre hay que considerar que el origen de coordenadas `(0,0)` se encuentra en la esquina inferior izquierda. 
+
+> Nota: la malla siempre se va a normalizar al momento de hacer cálculos. Sí se desea una malla en forma de rectángulo de `20x10[m]`,  lo apropiado sería realizar un ejemplo de un cuadrado de `1x1`, y luego en **FEMRIS** definir el alto y el ancho adecuados.
+
+Una vez obtenidos los valores de ubicación para cada nodo, y establecido una numeración para éstos (como así también una numeración para los elementos), pasamos al siguiente paso.
+
+## Paso 2. Redactar el archivo exampleXX.json
+
+Sí revisas el directorio [`core/qml/docs/examples`][example-url], puedes visualizar allí todos los ejemplos disponibles. Al crear un nuevo ejemplo, revisa cual fue el último ejemplo creado, y crea uno nuevo con el número que le sigue.
+
+> Por ejemplo, en este momento, el último caso fue `example8`. Nuestro nuevo ejemplo debería llamarse `example9`. El siguiente `example10`, y así sucesivamente.
+
+El archivo [`example4.json`][example-json] que estamos usando como base posee el siguiente contenido:
+
+```json
+{
+  "_comment" : "This file is used to generate the example4 in FEMRIS. You shouldn't try to edit it.",
+
+  "_sideloadNodes" : "These nodes are used to determine in which nodes apply the sideload",
+  "sideloadNodes" : [
+    [  2,  3  ],
+    [  3,  4  ],
+    [  4,  5  ],
+    [  2,  5  ]
+  ],
+
+  "_coordinates" : "The values are [ x-coord y-coord ]",
+  "coordinates" : [
+    [  0,  0  ],
+    [  0, -1  ],
+    [  1,  0  ],
+    [  0,  1  ],
+    [ -1,  0  ]
+  ],
+
+  "_elements" : "The values are [ indx-node1 ... indx-nodeN ]",
+  "elements" : [
+    [   1,  2,  3  ],
+    [   1,  3,  4  ],
+    [   1,  4,  5  ],
+    [   1,  5,  2  ]
+  ]
+}
+```
+
+Como se puede observar, es un archivo `.json` que posee tres miembros que destacan del resto.
+
+### `coordinates`
+
+Comenzemos con este bloque, que es el más sencillo de entender. Cada una de las filas de `coordinates` simboliza la ubicación espacial `x,y` de cada nodo presente en el elemento.
+
+Siguiendo el ejemplo, tenemos que:
+
+| Índice del Nodo | Ubicación en `x` | Ubicación en `y` | Nota
+| --------------- | ---------------- | ---------------- | ----
+| 1               | 0                | 0                | Nodo central
+| 2               | 0                |-1                | Nodo inferior
+| 3               | 1                | 0                | Nodo derecho
+| 4               | 0                | 1                | Nodo superior
+| 5               |-1                | 0                | Nodo izquierdo
+
+> El índice de cada nodo se obtiene implicitamente de la localización dentro de cada fila del _array_ con la posición del nodo. Es decir, sí tuvieramos en su lugar los siguientes valores en `coordinates`:
+> ```json
+>   "coordinates" : [
+>     [  0, -1  ],
+>     [  1,  0  ],
+>     [  0,  1  ],
+>     [ -1,  0  ],
+>     [  0,  0  ]
+>   ],
+> ```
+> El _nodo central_ sería el que estaría al final (con el índice `5`), y el _nodo inferior_ ubicaría la primera ubicación (con el índice `1`).
+
+Eso es todo lo referido a la ubicación de los nodos.
+
+### `elements`
+
+En `elements` se hayan definidos todos los elementos que componen la malla, en base a los nodos que lo componen. Veamos el caso del ejemplo:
+
+```js
+  "elements" : [        // nd1     - nd2 - nd3
+    [   1,  2,  3  ],   // central - inf - der
+    [   1,  3,  4  ],   // central - der - sup
+    [   1,  4,  5  ],   // central - sup - izq
+    [   1,  5,  2  ]    // central - izq - inf
+  ]
+```
+
+Se ha comentado a la derecha de cada _array_ a que nodos hace referencia cada uno de los valores en las filas de `elements`. Por ejemplo, el primer elemento `[ 1 , 2 , 3 ]` está compuesto por el nodo _central_, que le sigue el nodo _inferior_ y finalmente el _derecho_.
+
+> Nota: siempre se ha seguido aquí la creación de elementos siguiendo un orden antihorario de numeración. Esta es la forma correcta de definirlos, aunque lo realmente importante es la **consistencia** en la numeración.
+
+Al ver que hay tres valores por cada fila, se puede conocer a simple vista que el elemento resultante es un triángulo. En caso de que se desease usar elementos rectángulares, solo se debería agregar una nueva columna a `elements`.
+
+> Nota: `MATfem` maneja automáticamente la detección de elementos triangulares o rectangulares. Sin embargo, estos dos son los únicos tipos de elementos con los que trabaja.
+
+### `sideloadNodes`
+
+Finalmente, el bloque `sideloadNodes` indica cuales son los lados de frontera de la malla. Ésta detección no puede realizarse de forma automática sin recurrir a complejos algoritmos de detección, por lo que se pide al usuario definirlos.
+
+Veamos la siguiente imagen a continuación, para reconocer los lados de frontera de nuestro ejemplo elegido:
+
+![Imagen de ejemplo para el dominio, con los lados coloreados.][example-color]
+
+Como se puede observar, los lados reconocidos son los siguientes:
+
+| Lado    | Nodos que lo componen | Índice de los nodos
+| ------- | --------------------- | -------------------
+| _rojo_  | Inferior y derecho    | `(2, 3)`
+| _verde_ | Derecho y superior    | `(3, 4)`
+| _azul_  | Superior e izquierdo  | `(4, 5)`
+| _cyan_  | Inferior e izquierdo  | `(2, 5)`
+
+Sí hubiesen más nodos correspondientes a los diferentes lados, sólo se deberían de agregar estos a la fila correspondiente.
+
+> Los nodos en los lados se han de colocar siguiendo su orden de apareción. Por ejemplo, supongamos un lado con cuatro nodos, de la forma `(1)--(2)--(3)--(4)`. En este caso, la numeración final sería:
+> 
+> ```js
+>   "sideloadNodes" : [
+>     [ 1, 2, 3, 4  ],  // o [4, 3, 2, 1]
+>     ...
+>   ],
+> ```
+> La ubicación de los nodos en este _array_ es fundamental, ya que es preciso conocer cuales son los nodos en los extremos en algunos casos.
+
+## Paso 3. Obtención de la imagen.
+
+La imagen que necesita **FEMRIS** para visualizar el ejemplo no es generada de forma completamente automáticamente.
+
+El procedimiento para realizarla es el siguiente:
+
++ Ir a `core\qml\docs\examples\viz`, abrir el archivo `current.femris.js`, y pegar el contenido de `exampleXX.json`. Anteponer el _string_ `var G_CURRENT_DOMAIN = ` en la primera línea del archivo, para indicar que guarde el objeto `json` que pegamos en una variable llamada `G_CURRENT_DOMAIN`.
++ Guardar el archivo, y abrir `viz.html` en tu navegador web preferido.
++ Sacar una _captura_ del dominio generado allí (sí se visualiza correctamente, sino, puede que haya problemas en el `.json` que has creado).
++ Editalo siguiendo los otros ejemplos en `core\qml\docs\examples` como referencia (es decir, recortando la imagen principalmente).
++ Guarda el archivo en formato **PNG** con el nombre ``exampleXX.png``.
++ Copia tanto el nuevo `exampleXX.json` y el archivo ``exampleXX.png`` (reemplazando `XX` por el valor adecuado) en `core\qml\docs\examples`.
+
+Sí todo ha funcionado correctamente, abre **FEMRIS** y verifica que se encuentre allí. Debería no solo aparecer, sino ser además seleccionable para la resolución.
+
 <!-- REFERENCES -->
 [xml-info]:http://www.w3schools.com/xml/xml_whatis.asp
 [indice-image]:https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/indice.jpg
@@ -249,3 +406,8 @@ Allí también se encuentra todo el contenido en general del software, por lo qu
 [pull-request]:https://github.com/escudero89/femris/pulls?q=is%3Aopen+is%3Apr
 [github-femris]:https://github.com/escudero89/femris
 [github-femris-zip]:https://github.com/escudero89/femris/archive/master.zip
+
+[example-image]:https://raw.githubusercontent.com/escudero89/femris/master/core/qml/docs/examples/example4.png
+[example-url]:https://github.com/escudero89/femris/tree/master/core/qml/docs/examples
+[example-json]:https://raw.githubusercontent.com/escudero89/femris/master/core/qml/docs/examples/example4.json
+[example-color]:https://raw.githubusercontent.com/wiki/escudero89/femris/guide/elements/teachersGuide-example4.png
